@@ -5,11 +5,9 @@ affiliation: 大阪公立大学 大学院工学研究科 物質化学生命系�
 affiliation_en: Department of Chemical Engineering, Graduate School of Engineering, Osaka Metropolitan University
 address: 〒599-8531 大阪府堺市中区学園町1-1 なかもずキャンパス B5棟4階
 address_en: B5 Bldg. 4F, Nakamozu Campus, 1-1 Gakuen-cho, Naka-ku, Sakai, Osaka 599-8531, Japan
-# 臨時サイトのお知らせ（全ページ上部に表示）。不要になったら下の4行を消す
-notice: このサイトは装置工学グループの臨時サイトです。
-notice_en: This is a temporary website of the Process Systems Engineering Group.
-official_url: https://www.omu.ac.jp/eng/chemeng3/
-official_url_en: https://www.omu.ac.jp/eng/chemeng3e/
+# 臨時サイトのお知らせ（全ページ上部に表示）。HTMLも書ける。不要になったら下の2行を消す
+notice: このサイトは装置工学グループの臨時サイトです。正式なサイト（<a href="https://www.omu.ac.jp/eng/chemeng3/">https://www.omu.ac.jp/eng/chemeng3/</a>）は，現在システム障害の影響により閲覧できません。
+notice_en: This is a temporary website of the Process Systems Engineering Group. Our official website (<a href="https://www.omu.ac.jp/eng/chemeng3e/">https://www.omu.ac.jp/eng/chemeng3e/</a>) is currently unavailable due to a system failure.
 
 description: 大阪公立大学 化学工学分野 装置工学グループ（綿野研究室）。粉体プロセスの研究を行っています。
 

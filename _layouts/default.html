@@ -26,7 +26,7 @@
   {%- assign notice = site.notice -%}{%- if en -%}{%- assign notice = site.notice_en -%}{%- endif -%}
   {%- if notice %}
   <div class="site-notice" role="note">
-    <div class="wrap">{{ notice }}{% if site.official_url %} {% if en %}Official website: <a href="{{ site.official_url_en }}">{{ site.official_url_en }}</a>{% else %}正式なサイトは<a href="{{ site.official_url }}">こちら</a>です。{% endif %}{% endif %}</div>
+    <div class="wrap">{{ notice }}</div>
   </div>
   {%- endif %}
   <header class="site-header">
