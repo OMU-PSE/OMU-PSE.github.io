@@ -14,7 +14,7 @@ description: 大阪公立大学 化学工学分野 装置工学グループ（�
 # GitHub Pages の URL に合わせて設定してください。
 #   https://<ユーザー名>.github.io/<リポジトリ名>/ で公開する場合: baseurl: "/<リポジトリ名>"
 #   https://<ユーザー名>.github.io/ や独自ドメインで公開する場合:   baseurl: ""
-url: ""
+url: "https://omu-pse.github.io"
 baseurl: ""
 
 lang: ja
