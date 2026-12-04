@@ -1,0 +1,18 @@
+{%- comment -%} トップページのスライド画像。include.dir に画像フォルダを指定します。 {%- endcomment -%}
+<div class="hero" data-hero>
+  {%- for i in (1..4) %}
+  <img src="{{ include.dir | append: 'main_0' | append: i | append: '.png' | relative_url }}" alt=""{% if i == 1 %} class="is-active"{% else %} loading="lazy"{% endif %}>
+  {%- endfor %}
+</div>
+<script>
+  (function () {
+    var imgs = document.querySelectorAll('[data-hero] img');
+    if (imgs.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var i = 0;
+    setInterval(function () {
+      imgs[i].classList.remove('is-active');
+      i = (i + 1) % imgs.length;
+      imgs[i].classList.add('is-active');
+    }, 5000);
+  })();
+</script>

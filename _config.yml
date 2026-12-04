@@ -1,0 +1,32 @@
+# サイト全体の設定
+title: 装置工学グループ
+title_en: Process Systems Engineering Group
+affiliation: 大阪公立大学 大学院工学研究科 物質化学生命系専攻 化学工学分野
+affiliation_en: Department of Chemical Engineering, Graduate School of Engineering, Osaka Metropolitan University
+address: 〒599-8531 大阪府堺市中区学園町1-1 なかもずキャンパス B5棟4階
+address_en: B5 Bldg. 4F, Nakamozu Campus, 1-1 Gakuen-cho, Naka-ku, Sakai, Osaka 599-8531, Japan
+description: 大阪公立大学 化学工学分野 装置工学グループ（綿野研究室）。粉体プロセスの研究を行っています。
+
+# GitHub Pages の URL に合わせて設定してください。
+#   https://<ユーザー名>.github.io/<リポジトリ名>/ で公開する場合: baseurl: "/<リポジトリ名>"
+#   https://<ユーザー名>.github.io/ や独自ドメインで公開する場合:   baseurl: ""
+url: ""
+baseurl: ""
+
+lang: ja
+timezone: Asia/Tokyo
+permalink: /news/:title/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page, lang: ja }
+  - scope: { path: "", type: posts }
+    values: { layout: post, lang: ja }
+  - scope: { path: "en" }
+    values: { lang: en }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

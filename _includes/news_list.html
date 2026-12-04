@@ -1,0 +1,13 @@
+{%- comment -%}
+  ニュース一覧。include.limit で件数を指定できます。
+  本文の無い記事（front matter に no_body: true）はタイトルのみ表示します。
+{%- endcomment -%}
+{%- if include.limit -%}{%- assign posts = site.posts | slice: 0, include.limit -%}{%- else -%}{%- assign posts = site.posts -%}{%- endif -%}
+<ul class="news-list">
+  {%- for post in posts %}
+  <li>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+    {% if post.no_body %}<span>{{ post.title }}</span>{% else %}<a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>

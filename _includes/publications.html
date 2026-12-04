@@ -1,0 +1,18 @@
+{%- comment -%} 研究業績の一覧。データは _data/publications.yml にあります。 {%- endcomment -%}
+<ul class="year-nav">
+  {%- for y in site.data.publications %}
+  <li><a href="#y{{ y.year }}">{{ y.year }}</a></li>
+  {%- endfor %}
+</ul>
+{%- for y in site.data.publications %}
+<h2 id="y{{ y.year }}">{{ y.year }}</h2>
+<ol class="pubs">
+  {%- for p in y.items %}
+  <li>
+    <span class="pub-title">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+    <span class="pub-authors">{{ p.authors }}</span>
+    {%- if p.source %}<span class="pub-source">{{ p.source }}</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>
+{%- endfor %}

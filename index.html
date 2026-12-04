@@ -1,0 +1,28 @@
+---
+layout: default
+title: 装置工学グループ
+lang: ja
+ref: home
+---
+{% include hero.html dir='/assets/img/' %}
+
+<section class="home-section">
+  <div class="wrap">
+    <h2>粉体プロセスの研究</h2>
+    <p class="lead">装置工学グループでは，医薬品・化粧品・食品から電池材料・セラミックスまで，多種多様な粉体に高い機能性を付与する粉体プロセスの研究開発，モデル解析，コンピュータシミュレーションを行っています。</p>
+    <div class="cards">
+      <a class="card" href="{{ '/research/' | relative_url }}"><strong>研究内容</strong><span>粒子設計，スケールアップ，計測と制御，電池製造プロセス，数値シミュレーション</span></a>
+      <a class="card" href="{{ '/members/' | relative_url }}"><strong>メンバー</strong><span>教員・スタッフ・学生</span></a>
+      <a class="card" href="{{ '/publications/' | relative_url }}"><strong>研究業績</strong><span>原著論文の一覧（年別）</span></a>
+      <a class="card" href="{{ '/students/' | relative_url }}"><strong>志望する学生へ</strong><span>研究室の雰囲気と主な就職先</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="home-section alt">
+  <div class="wrap">
+    <h2>Lab News</h2>
+    {% include news_list.html limit=7 %}
+    <p class="more"><a href="{{ '/news/' | relative_url }}">一覧を見る →</a></p>
+  </div>
+</section>

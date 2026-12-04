@@ -1,0 +1,15 @@
+# ヘッダーのメニュー。並び順がそのまま表示順になります。
+ja:
+  - { title: ホーム, url: / }
+  - { title: 研究内容, url: /research/ }
+  - { title: メンバー, url: /members/ }
+  - { title: 研究業績, url: /publications/ }
+  - { title: Awards, url: /awards/ }
+  - { title: Lab News, url: /news/ }
+  - { title: 志望する学生へ, url: /students/ }
+  - { title: アクセス, url: /access/ }
+en:
+  - { title: Home, url: /en/ }
+  - { title: People, url: /en/members/ }
+  - { title: Publications, url: /en/publications/ }
+  - { title: Access, url: /en/access/ }

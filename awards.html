@@ -1,0 +1,16 @@
+---
+title: Awards
+lang: ja
+ref: awards
+permalink: /awards/
+---
+{%- comment -%} データは _data/awards.yml にあります。 {%- endcomment -%}
+<ol class="pubs awards">
+  {%- for a in site.data.awards %}
+  <li>
+    <span class="pub-title">{{ a.title }}</span>
+    <span class="pub-authors">{{ a.authors }}</span>
+    {%- if a.source %}<span class="pub-source">{{ a.source }}</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>

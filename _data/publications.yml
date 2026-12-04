@@ -1,0 +1,565 @@
+# 研究業績（原著論文）。新しい論文は該当年の items の先頭に追加してください。
+# title: 論文題目 / url: DOIのURL / authors: 著者（責任著者に*） / source: 雑誌名, 巻, ページ (年)
+- year: 2026
+  items:
+  - title: Influence of Liquid Bridge Force Model Implementation on DEM Simulations of Wet Powder Behavior
+    url: https://doi.org/10.1080/00219592.2026.2668740
+    authors: T. Otsu, S. Ohsaki, S. Watano, H. Nakamura*
+    source: J. Chem. Eng. Japan, 59, 2668740 (2026)
+  - title: Development of tangential contact force model for DEM simulation of wet powder
+    url: https://doi.org/10.1016/j.cherd.2026.05.031
+    authors: T. Otsu, S. Ohsaki, S. Watano, H. Nakamura*
+    source: Chem. Eng. Res. Des., 230, 925-941 (2026)
+  - title: DEM study of adhesive behavior in collisions of composite particles with different surface structures
+    url: https://doi.org/10.1016/j.apt.2026.105306
+    authors: A. Omori, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Adv. Powder Technol, 37, 105306 (2026)
+  - title: Continuous-flow synthesis of spherical Li4SnS4 solid electrolyte particles via spray drying
+    url: https://doi.org/10.1016/j.powtec.2026.122649
+    authors: R. Osaki, H. Tanigaki, M. Iwao, S. Ohsaki*, K. Motohashi, A. Sakuda, A. Hayashi, H. Nakamura, S. Watano
+    source: Powder Technol, 480, 122649 (2026)
+  - title: Monte Carlo Approach for Liquid-Phase Adsorption of Drugs in Metal–Organic Frameworks
+    url: https://doi.org/10.1021/acsomega.5c12120
+    authors: K. Ohshima, S. Ohsaki*, S. Watano, H. Nakamura
+    source: ACS Omega, 11, 21857–21869 (2026)
+  - title: Continuous hot-melt kneading for composite sulfur, conductive additive, and solid electrolyte in all-solid-state lithium-sulfur batteries
+    url: https://doi.org/10.1016/j.powtec.2026.122482
+    authors: M. Iwao, H. Harada, S. Ohsaki, S. Watano, H. Nakamura*
+    source: Powder Technol., 478, 122482 (2026)
+  - title: 'Effect of size distribution of solid electrolyte on tortuosity of ionic conductive paths: A combined experimental and simulation study'
+    url: https://doi.org/10.1016/j.est.2026.120973
+    authors: T. Yano*, M. Hofer, S. Ohsaki*, H. Nakamura, S. Watano, S. Asano, G. Inoue, A. Kwade, P. Michalowski
+    source: J. Energy Storage, 153, 120973 (2026)
+  - title: Quantitative evaluation of transient pressure fluctuation behavior in jump tests applied to pharmaceutical powder materials
+    url: https://doi.org/10.1016/j.powtec.2025.122105
+    authors: Y. Imayoshi, S. Ohsaki*, H. Nakamura, S. Watano, P. Tchoreloff, V. Mazel*
+    source: Powder Technol., 471, 122105 (2026)
+  - title: 'Curcumin-loaded ZIF-8 Nanoparticles for Pulmonary Administration: Investigating One-pot Synthesis Mechanism in Water-ethanol System and Intracellular Uptake Amount'
+    url: https://doi.org/10.1016/j.colsurfa.2025.139222
+    authors: K. Ohshima, M. Hirohata, S. Ohsaki*, H. Nakamura, T. Nomura*, S. Watano
+    source: Colloid Surface A, 733, 139222 (2026)
+  - title: Correlation between sulfur-existing regions in sulfur/porous-carbon composite particles and electrochemical performance of all-solid-state lithium-sulfur batteries
+    url: https://doi.org/10.1016/j.jpowsour.2025.238866
+    authors: M. Iwao, S. Ohsaki, S. Watano, H. Nakamura*
+    source: J. Power Sources, 663, 238866 (2026)
+  - title: 'Mechanisms of the loading of ibuprofen into UiO-66s in various solvents: A combined experimental and MC simulation study'
+    url: https://doi.org/10.1016/j.micromeso.2025.113872
+    authors: K. Ohshima, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Microporous Mesoporous Mater., 399, 113872 (2026)
+- year: 2025
+  items:
+  - title: Prediction of granule properties for pesticide formulations using pressure transmission of wet kneaded powder
+    url: https://doi.org/10.1016/j.apt.2025.105127
+    authors: M. Sugimoto, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Adv. Powder Technol., 36, 105127 (2025)
+  - title: Computational analysis to identify key factors governing drug encapsulation of cyclodextrin-based metal–organic frameworks
+    url: https://doi.org/10.1016/j.ijpharm.2025.126294
+    authors: A. Ohashi, K. Ohshima, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Int. J. Pharm., 684, 126294 (2025)
+  - title: Deep understanding of relations between internal tablet structure and die wall pressure fluctuations in rotary tableting machines
+    url: https://doi.org/10.1016/j.ijpharm.2025.126115
+    authors: Y. Imayoshi, K. Hanyu, S. Ohsaki*, H. Nakamura,S. Watano
+    source: Int. J. Pharm., 684, 126115 (2025)
+  - title: Coarse-grained DEM simulation for mixing and segregation of binary-sized particles
+    url: https://doi.org/10.1016/j.apt.2025.104875
+    authors: N. Kishida, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Adv. Powder Technol., 36, 104875 (2025)
+  - title: Elucidation of the capping mechanism during the high-speed tableting process based on FEM simulation and fracture mechanics analysis
+    url: https://doi.org/10.1016/j.xphs.2025.103784
+    authors: Y. Imayoshi, S. Ohsaki*, H. Nakamura, S. Watano
+    source: J. Pharm. Sci., 114, 103784 (2025)
+  - title: Influence of Solvents on Drug Loading Capacity of Metal–Organic Frameworks Focusing on Solvent Dipole Moment
+    url: https://doi.org/10.1021/acs.langmuir.4c04896
+    authors: K. Ohshima, K. Mizomichi (HORIBA), S. Ohsaki*, H. Nakamura, S. Watano
+    source: Langmuir, 41, 8117–8124 (2025)
+  - title: Surrogate model of DEM simulation for binary-sized particle mixing and segregation
+    url: https://doi.org/10.1016/j.powtec.2025.120811
+    authors: N. Kishida, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Powder Technol., 455, 120811 (2025)
+  - title: Optimizing data-sampling period in a machine learning-based surrogate model for powder mixing simulations
+    url: https://doi.org/10.1016/j.powtec.2024.120584
+    authors: N. Kishida, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Powder Technol., 452, 120584 (2025)
+  - title: 'Application of cyclodextrin-based metal-organic frameworks for multi-drug carriers: A combined experimental and simulation study'
+    url: https://doi.org/10.1016/j.ijpharm.2024.125104
+    authors: A. Ohashi, K. Ohshima, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Int. J. Pharm., 670, 125104 (2025)
+  - title: Relationship between the agitation torque of the wet iron ore powder and pellet properties
+    url: https://doi.org/10.2355/isijinternational.ISIJINT-2024-281
+    authors: K. Kumeda, H. Nakamura*, S. Ohsaki, S. Watano, S. Fujiwara, Y. Iwami, A. Murao
+    source: ISIJ International, 65, 62-69 (2025)
+  - title: 多孔性金属錯体粒子の凝集体構造が圧縮成型性および吸着性能に及ぼす影響
+    url: https://doi.org/10.4164/sptj.62.280
+    authors: 大崎 修司*，髙岡 皓平，寺西 章人，仲村 英也，綿野 哲
+    source: 粉体工学会誌, 62, 280-287 (2025)
+  - title: 第23章 MOF粒子への薬物包摂機構の解明
+    authors: 大崎 修司（分担執筆）
+    source: 金属有機構造体(MOF)研究の動向と用途展開，ppXX-XX シーエムシー出版編集部 編集 ISBN 978-4-7813-1864-6
+- year: 2024
+  items:
+  - title: Effect of cholesterol on nanoparticle translocation across a lipid bilayer
+    url: https://doi.org/10.1039/D4CP00330F
+    authors: M. Tajima, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Phys. Chem. Chem. Phys., 26, 21229-21239 (2024)
+  - title: Continuous synthesis of drug particles via spray drying of emulsions obtained by mechanical emulsification and ouzo effect
+    url: https://doi.org/10.1016/j.powtec.2024.119878
+    authors: A. Oshiro, A. HatadaS. Ohsaki*, H. Nakamura, S. Watano
+    source: Powder Technol., 442, 119878 (2024)
+  - title: A Method for the Tensile Strength Prediction of Tablets with Differing Powder Plasticities
+    url: https://doi.org/10.1248/cpb.c24-00090
+    authors: T. Yano, A. Oshiro, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Chem. Pharm. Bull., 72, 374-380 (2024)
+  - title: Effect of reaction temperature and impact force on formation and particle shape of β-Li3PS4 in liquid phase synthesis
+    url: https://doi.org/10.1016/j.apt.2024.104408
+    authors: C. Tatsuda, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Adv. Powder Technol., 35, 104408 (2024)
+  - title: Quantitative analysis of wet kneading states by a novel compression test
+    url: https://doi.org/10.1016/j.apt.2024.104336
+    authors: J. Matsumoto, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Adv. Powder Technol., 35, 104336 (2024)
+  - title: 遊星ボールミルを用いた機能分離型のコアシェル構造を有する樹脂微粒子の作製と耐熱性の評価
+    url: https://doi.org/10.4164/sptj.61.724
+    authors: 永井 孝， 綿野 哲*
+    source: 粉体工学会誌, 61, 724-732 (2024)
+  - title: 多粒子有限要素法を用いた粉体圧縮成形プロセスと成形体の圧壊強度試験の数値解析
+    url: https://doi.org/10.4164/sptj.61.486
+    authors: 大崎 修司*，今吉 優輔，小川 航輝，仲村 英也， 綿野 哲
+    source: 粉体工学会誌, 61, 486-492 (2024)
+  - title: 離散要素法による塑性変形性の異なる二成分混合粉体の圧縮特性評価
+    url: https://doi.org/10.4164/sptj.61.144
+    authors: 矢野 武尊，大崎 修司*，仲村 英也， 綿野 哲
+    source: 粉体工学会誌, 61, 144-153 (2024)
+  - title: 第6章 製剤（粉体）のシミュレーション
+    authors: 大崎 修司（分担執筆）
+    source: 最近の化学工学72 化学工学系流体シミュレーションの最前線 基礎・実線・将来展望，pp67-78 化学工学会 関東支部編 化学工学 粒子・流体プロセス部会著 ISBN 978-4-86693-894-3 C3043
+- year: 2023
+  items:
+  - title: Statistical analysis of electrode fabrication process for all-solid-state batteries and effects of electrode fabrication conditions on battery performance
+    url: https://doi.org/10.1016/j.apt.2023.104264
+    authors: T. Kawaguchi, H. Nakamura*, E. Hayakawa, S. Ohsaki, S. Watano
+    source: Adv. Powder Technol., 34, 104264 (2023)
+  - title: 'Compression properties of bimodal powders with different plasticities in the elastoplastic powder compression process: A numerical analysis'
+    url: https://doi.org/10.1016/j.apt.2023.104245
+    authors: T. Yano, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Adv. Powder Technol., 34, 104245 (2023)
+  - title: Development of ultra-fast computing method for powder mixing process
+    url: https://doi.org/10.1016/j.cej.2023.146166
+    authors: N. Kishida, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Chem. Eng. J., 475, 146166 (2023)
+  - title: Development of a simple in-die method for determination of capping tendency in rotary tableting machines
+    url: https://doi.org/10.1248/cpb.c23-00168
+    authors: Y. Imayoshi, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Chem. Pharm. Bull., 71, 566–575 (2023)
+  - title: Numerical study on deposition of non-spherical shaped particles in cascade impactor
+    url: https://doi.org/10.1016/j.apt.2023.104045
+    authors: R. Mitani, S. Ohsaki, H. Nakamura, S. Watano*
+    source: Adv. Powder Technol., 34, 104045 (2023)
+  - title: Continuous Compositing Process of Sulfur/Conductive-Additive Composite Particles for All-Solid-State LithiumSulfur Batteries
+    url: https://doi.org/10.1002/aesr.202200206
+    authors: M. Iwao, H. Miyamoto, H. Nakamura*, E. Hayakawa, S. Ohsaki, S. Watano
+    source: Adv. Energy Sustainability Res., 2023, 2200206 (2023)
+  - title: Optimum Water Content Estimation for Wet Granulation of Iron Ore Powders with Quicklime Binder
+    url: https://doi.org/10.2355/isijinternational.ISIJINT-2022-498
+    authors: S. Yokokawa, H. Nakamura*, T. Otsu, S. Ohsaki, S. Watano, S. Fujiwara, T. Higuchi
+    source: ISIJ Int., 63, 670-677 (2023)
+  - title: Design of active-material/solid-electrolyte composite particles with conductive additives for all-solid-state lithium-ion batteries
+    url: https://doi.org/10.1016/j.jpowsour.2022.232379
+    authors: E. Hayakawa, H. Nakamura*, S. Ohsaki, S. Watano
+    source: J. Power Sources, 55, 232379 (2023)
+  - title: 連続式二軸造粒機における充填率と結合液添加率が造粒プロセスに与える影響に関する実験および数値解析
+    url: https://doi.org/10.4164/sptj.60.720
+    authors: 松下 美卯，大崎 修司*，仲村 英也， 綿野 哲
+    source: 粉体工学会誌, 60, 720-728 (2023)
+  - title: 全固体電池に用いる硫化物系固体電解質粒子の湿式粉砕と活物質ー固体電解質乾式コーティングへの応用
+    url: https://doi.org/10.4164/sptj.60.559
+    authors: 仲村 英也*，益山 朋之，大崎 修司，綿野 哲
+    source: 粉体工学会誌, 60, 559-556 (2023)
+  - title: 圧縮速度を考慮した打錠プロセスの数値解析手法
+    url: https://doi.org/10.4164/sptj.60.79
+    authors: 大崎 修司
+    source: 粉体工学会誌, 60, 79-83 (2023)
+  - title: ヨーロッパ滞在記
+    authors: 今吉 優輔
+    source: 粉体工学会誌, 60, 35-36 (2023)
+- year: 2022
+  items:
+  - title: Continuous measurement of die wall pressure in a rotary tablet machine
+    url: https://doi.org/10.1016/j.ijpharm.2022.122251
+    authors: Y. Imayoshi, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Int. J. Pharm, 627, 122251 (2022)
+  - title: 'Effect of fill level in continuous twin-screw granulator: A combined experimental and simulation study'
+    url: https://doi.org/10.1016/j.apt.2022.103822
+    authors: M. Matsushita, S. Ohsaki*, S. Nara, H. Nakamura, S. Watano*
+    source: Adv. Powder Technol., 33, 103822 (2022)
+  - title: pH dependence of drug release behavior from metal-organic framework particle with different acid-base resistances
+    url: https://doi.org/10.1016/j.ica.2022.121143
+    authors: K. Akagi, K. Ohshima, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Inorganica Chim. Acta, 542, 121143 (2022)
+  - title: Numerical simulation of wet granulation using the DEM–PBM coupling method with a deterministically calculated agglomeration kernel
+    url: https://doi.org/10.1016/j.cej.2022.138298
+    authors: H. Nakamura*, T. Baba, S. Ohsaki, S. Watano, K. Takehara, T. Higuchi
+    source: Chem. Eng. J., 450, 138298 (2022)
+  - title: Dry mixing of cathode composite powder for all-solid-state batteries using a high-shear mixer
+    url: https://doi.org/10.1016/j.apt.2022.103705
+    authors: E. Hayakawa, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Adv. Powder Technol., 33, 103705 (2022)
+  - title: Solid electrolyte/graphite composite particle for an all-solid-state lithium-ion battery
+    url: https://doi.org/10.1016/j.apt.2022.103633
+    authors: M. Iwao, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Adv. Powder Technol., 33, 103633 (2022)
+  - title: Mechanism of Solubility Enhancement of Poorly Water-Soluble Drugs Triggered by Zeolitic Imidazolate Frameworks
+    url: https://doi.org/10.1248/cpb.c22-00020
+    authors: K. Ohshima, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Chem. Pharm. Bull., 70, 383-390 (2022)
+  - title: Characterization of solid-electrolyte/active-material composite particles with different surface morphologies for all-solid-state batteries
+    url: https://doi.org/10.1016/j.apt.2022.103470
+    authors: E. Hayakawa, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Adv. Powder Technol., 33, 103470 (2022)
+  - title: Determining Optimum Water Content for Iron Ore Granulation using Agitation Torque of Wet Ore Powder
+    url: https://doi.org/10.2355/isijinternational.ISIJINT-2022-009
+    authors: T. Otsu, H. Nakamura*, S. Ohsaki, S. Watano
+    source: ISIJ Int., 62, 1381-1388 (2022)
+  - title: 固体分散体の溶出改善に対するマンニトールの添加効果
+    url: https://doi.org/10.4164/sptj.59.331
+    authors: 福田誠人, 綿野 哲
+    source: 粉体工学会誌, 59, 331-337 (2022)
+  - title: 経口徐放性製剤の溶出過程の直接観察と律速段階の解明
+    url: https://doi.org/10.4164/sptj.59.160
+    authors: 大崎 修司*，赤木 航平，仲村 英也，綿野 哲
+    source: 粉体工学会誌, 59, 160-166 (2022)
+  - title: 湿式粉砕難溶性薬物の噴霧乾燥プロセスの検討
+    url: https://doi.org/10.4164/sptj.59.4
+    authors: 福田誠人, 綿野 哲
+    source: 粉体工学会誌, 59, 4-10 (2022)
+- year: 2021
+  items:
+  - title: Characterization of Tableting Speed-Dependent Deformation Properties of Active Pharmaceutical Ingredients in Powder Mixtures Using Out-of-Die Method
+    url: https://doi.org/10.1248/cpb.c21-00665
+    authors: D. Mizunaga*, M. Koseki, N. Kamemoto, S. Watano
+    source: Chem. Pharm. Bull., 69, 1184-1194 (2021)
+  - title: Coarse-Grained Discrete Element Method of Particle Behavior and Heat Transfer in a Rotary Kiln
+    url: https://doi.org/10.1016/j.cej.2021.130969
+    authors: Motoaki Saruwatari and Hideya Nakamura*
+    source: Chem. Eng. J. 428, 130969 (2022)
+  - title: Coarse-grained discrete element simulation of particle flow and mixing in a vertical high-shear mixer
+    url: https://doi.org/10.1016/j.powtec.2021.05.028
+    authors: N. Kishida, H. Nakamura*, H. Takimoto, S. Ohsaki, S. Watano
+    source: Powder Technology, 390, 1-10 (2021).
+  - title: Size control of sulfide-based solid electrolyte particles through liquid-phase synthesis
+    url: https://doi.org/10.1016/j.powtec.2021.04.050
+    authors: S. Ohsaki, T. Yano, A. Hatada, H. Nakamura, S. Watano*
+    source: Powder Technology, 387, 415-420 (2021).
+  - title: Direct translocation of a negatively charged nanoparticle across a negatively charged model cell membrane
+    url: https://doi.org/10.1039/D0CP06278B
+    authors: Y. Ikeda, H. Nakamura*, S. Ohsaki, S. Watano
+    source: Physical Chemistry Chemical Physics, 23, 10591-10599 (2021)
+  - title: Parameter calibration of discrete element method modelling for cohesive and non-spherical particles of powder
+    url: https://doi.org/10.1016/j.powtec.2021.03.044
+    authors: C. Hoshishima, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Powder Technology, 386, 199-208 (2021)
+  - title: Improvement of Solubility of Sparingly Water-Soluble Drug Triggered by Metal-Organic Framework
+    url: https://doi.org/10.1016/j.jddst.2021.102490
+    authors: S. Ohsaki, H. Satsuma, H. Nakamura, S. Watano*
+    source: Journal of Drug Delivery Science and Technology, 63, 102490 (2021).
+  - title: Numerical study on compression processes of cohesive bimodal particles and their packing structure
+    authors: T. Yano, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Advanced Powder Technology, 32, 1362-1368 (2021)
+  - title: 'Numerical study on spray drying process: effect of nonuniform temperature field and interaction between droplets on evaporation rates of individual droplets'
+    url: https://doi.org/10.1248/cpb.c20-00788
+    authors: S. Okada, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Chemical and Pharmaceutical Bulletin, 69, 203-210 (2021)
+  - title: DEM–PBM coupling method for the layering granulation of iron ore
+    url: https://doi.org/10.1016/j.powtec.2020.09.059
+    authors: T. Baba, H. Nakamura*, H. Takimoto, S. Ohsaki, S. Watano, K. Takehara, T. Higuchi, T. Hirosawa, T. Yamamoto
+    source: Powder Technology, 378, 40-50 (2021)
+  - title: 光触媒式小型空気清浄機による飛沫除去挙動の評価
+    url: https://doi.org/10.11203/jar.36.263
+    authors: 秋吉 優史，綿野 哲，落合 剛
+    source: エアロゾル研究, 36, 263-272 (2021)
+  - title: Neural Networkを用いた医薬品固形製剤の連続生産プロセスの解析
+    url: https://doi.org/10.4164/sptj.58.414
+    authors: 松岡 由香里，大崎 修司，仲村 英也，綿野 哲
+    source: 粉体工学会誌, 58, 414-423 (2021)
+  - title: レイヤリング造粒における粒子積層の数値シミュレーション
+    url: https://doi.org/10.2355/tetsutohagane.TETSU-2020-079
+    authors: 仲村 英也，河田 晟生，馬場 智也，大崎 修司，綿野 哲
+    source: 鉄と鋼, 107, 394-402 (2021)
+  - title: 粉末吸入製剤の口腔内における付着現象の解析
+    url: https://doi.org/10.4164/sptj.58.127
+    authors: 三谷 亮介， 大崎 修司， 仲村 英也， 綿野 哲
+    source: 粉体工学会誌, 58, 127-137 (2021)
+  - title: マルチリング媒体型粉砕機を用いた難水溶性薬物の微粒子化
+    url: https://doi.org/10.4164/sptj.58.52
+    authors: 福田誠人, 綿野 哲
+    source: 粉体工学会誌, 58, 52-58 (2021)
+- year: 2020
+  items:
+  - title: Coarse-grained discrete element method for granular shear flow
+    url: https://doi.org/10.1016/j.ceja.2020.100050
+    authors: H. Nakamura*, H. Takimoto, N. Kishida, S. Ohsaki, S. Watano
+    source: Chemical Engineering Journal Advances, 4(15), 100050 (2020)
+  - title: Numerical Study on Particle Adhesion in Dry Powder Inhaler Device
+    url: https://doi.org/10.1248/cpb.c20-00106
+    authors: R. Mitani, S. Ohsaki, H. Nakamura, S. Watano*
+    source: Chemical and Pharmaceutical Bulletin, 68(8), 726-736 (2020)
+  - title: Estimation of evaporation rate of water droplet group in spray drying process
+    url: https://doi.org/10.1016/j.ces.2020.115938
+    authors: S. Okada, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: Chemical Engineering Science, 227, 115938 (2020)
+  - title: Control of Gate Adsorption Characteristics of Flexible Metal-Organic Frameworks by Crystal Defect
+    url: https://doi.org/10.1016/j.micromeso.2020.110215
+    authors: S. Ohsaki, R. Nakazawa, A. Teranishi, H. Nakamura, S. Watano*
+    source: Microporous and Mesoporous Materials, 302, 110215 (2020)
+  - title: Dry coating of active material particles with sulfide solid electrolytes for an all-solid-state lithium battery
+    url: https://doi.org/10.1016/j.jpowsour.2019.227579
+    authors: H. Nakamura*, T. Kawaguchi, T. Masuyama, A. Sakuda, T. Saito, K. Kuratani, S. Ohsaki, S. Watano
+    source: Journal of Power Sources, 448, 227579 (2020).
+  - title: Numerical Study for Tableting Process in Consideration of Compression Speed
+    url: https://doi.org/10.1016/j.ijpharm.2019.118936
+    authors: S. Ohsaki, K. Kushida, Y. Matsuda, H. Nakamura, S. Watano*
+    source: International Journal of Pharmaceutics, 575, 118936 (2020).
+  - title: Flowability improvement of soft metal-organic framework particles by wet granulation
+    url: https://doi.org/10.1016/j.micromeso.2019.109785
+    authors: S. Ohsaki, Y. Nakahara, H. Nakamura, S. Watano*
+    source: Microporous and Mesoporous Materials, 293, 109785 (2020).
+  - title: Numerical study on granule aggregation and breakage in fluidized bed granulation by a novel PBM with DEM-CFD coupling approach
+    url: https://doi.org/10.1016/j.powtec.2019.11.027
+    authors: K. Hayashi*, H. Nakamura, S. Watano
+    source: Powder Technology, 360, 1321-1336 (2020).
+  - title: ロータリー打錠機を用いた医薬品粉体の圧縮特性におよぼす圧縮速度の影響の定量的評価法の構築
+    url: https://doi.org/10.4164/sptj.57.577
+    authors: 水永大輔, 古関美香, 綿野 哲
+    source: 粉体工学会誌, Vol. 57, p. 577-587 (2020)
+  - title: 動的な液架橋による粒子間付着現象の数値解析
+    url: https://doi.org/10.14356/hptf.14502
+    authors: 仲村英也，菅裕之
+    source: 日本接着学会誌 Vol. 56 (2020) p. 190-196
+  - title: 直打連続生産システムを用いた微量含量製剤の製造法検討
+    url: https://doi.org/10.4164/sptj.57.233
+    authors: 堀部雅史, 田草川 翔太, 薗田良一, 伏見伸介, 綿野 哲
+    source: 粉体工学会誌, 57, 233-240 (2020)
+  - title: 微弱な電場印加によるナノ粒子の細胞膜透過
+    url: https://doi.org/10.4164/sptj.57.25
+    authors: 仲村英也
+    source: 粉体工学会誌, 57, 25-30 (2020)
+  - title: 綺麗な理論からみる化学工学
+    authors: 馬場智也
+    source: 化学工学会誌, 84, 86 (2020)
+  - title: 乾式コーティング技術を用いた電極活物質とイオン伝導材料の複合粒子の設計
+    url: https://doi.org/10.2497/jjspm.67.149
+    authors: 仲村英也
+    source: 粉体および粉末冶金, 67, 149-152 (2020)
+  - title: 薬物微量含量製剤における混合工程のスケールアップ法の確立
+    url: https://doi.org/10.4164/sptj.57.12
+    authors: 堀部 雅史, 薗田 良一, 綿野 哲
+    source: 粉体工学会誌, 57, 12-18 (2020)
+- year: 2019
+  items:
+  - title: Effect of Particle–Wall Interaction and Particle Shape on Particle Deposition Behavior in Human Respiratory System
+    url: https://doi.org/10.1248/cpb.c19-00693
+    authors: S. Ohsaki, R. Mitani, S. Fujiwara, H. Nakamura, S. Watano*
+    source: Chemical and Pharmaceutical Bulletin, 67, 1328-1336 (2019).
+  - title: Development of Universal Formulation with Superior Re-dispersion Using Nanocrystal Approach with Simultaneous Identification of API Physicochemical Properties
+    url: https://doi.org/10.1248/cpb.c19-00092
+    authors: H. Fujii*, S. Watano
+    source: Chemical and Pharmaceutical Bulletin, 67, 1050-1060 (2019).
+  - title: Direct translocation of nanoparticles across a model cell membrane by nanoparticle-induced local enhancement of membrane potential
+    url: https://doi.org/10.1039/C9CP02935D
+    authors: H. Nakamura*, K. Sezawa, M. Hata, S. Ohsaki, S. Watano
+    source: Physical Chemistry Chemical Physics, 21, 18830-18838 (2019).
+  - title: Novel population balance model for granule aggregation and breakage in fluidized bed granulation and drying
+    url: https://doi.org/10.1016/j.powtec.2018.10.036
+    authors: K. Hayashi*, S. Watano
+    source: Powder Technology, 342, 664-675 (2019).
+- year: 2018
+  items:
+  - title: Effect of number of hydroxyl groups of fullerenol C60(OH)n on its interaction with cell membrane
+    authors: H. Nakamura, Y. Nozaki, Y. Koizumi, S. Watano
+    source: Journal of the Taiwan Institute of Chemical Engineers, 90, 18-24 (2018).
+  - title: Diffusion phenomena of propane and propylene in colloidal zeolitic imidazolate Framework-8 particles
+    authors: S. Ohsaki, Y. Morimoto, S. Watanabe, H. Tanaka, M. T. Miyahara
+    source: Journal of the Taiwan Institute of Chemical Engineers, 90, 79-84 (2018).
+  - title: Effect of collision angle on particle-particle adhesion of colliding particles through liquid droplet
+    authors: H. Kan, H. Nakamura, S. Watano
+    source: Advanced Powder Technology, 29, 1317-1322 (2018).
+  - title: Continuous synthesis of nano-drug particles by antisolvent crystallization using a porous hollow-fiber membrane module
+    authors: J. C. W. Ferna, S. Ohsaki, S. Watano, R. Pfeffer
+    source: International Journal of Pharmaceutics, 543, 139-150 (2018).
+  - title: Scale-Up of Lubricant Mixing Process by Using V-Type Blender Based on Discrete Element Method
+    authors: M. Horibe, R. Sonoda, S. Watano
+    source: Chemical and Pharmaceutical Bulletin, 66, 548-553 (2018).
+  - title: 'Direct Permeation of Nanoparticles Across Cell Membrane: A Review'
+    authors: H. Nakamura, S. Watano
+    source: KONA Powder and Particle Journal, 35, 49-65 (2018).
+  - title: オンライン粒子測定装置を用いた流動層造粒機構の検討
+    authors: 林 健太朗, 綿野 哲
+    source: 粉体工学会誌, 55, 316-323 (2018)
+  - title: 流動層を用いた農薬懸濁液の直接顆粒化法における顆粒成長の数値解析
+    authors: 柳澤和幸, 島田直樹，綿野 哲
+    source: 粉体工学会誌, 55, 20-28 (2018).
+- year: 2017
+  items:
+  - title: Effect of binder composition on physicochemical properties of water dispersible granules obtained through direct granulation of agrochemical suspension using fluidized bed
+    authors: K. Yanagisawa, T. Muroi, T. Ohtsubo, S. Watano
+    source: Journal of Pesticide Science, 42, 112-115 (2017).
+  - title: Effect of droplet size on particle-particle adhesion of colliding particles through droplet
+    authors: H. Kan, H. Nakamura, S. Watano
+    source: Powder Technology, 321, 318-325 (2017).
+  - title: Free Energy Analysis for Adsorption-Induced Structural Transition of Colloidal Zeolitic Imidazolate Framework-8 Particles
+    authors: S. Ohsaki, S. Watanabe, H. Tanaka, M. T. Miyahara
+    source: The Journal of Physical Chemistry C, 121, 20366-20374 (2017).
+  - title: Characterization of Performance in a Microreactor and its Application to the Synthesis of Porous Coordination Polymer Particles
+    authors: S. Watanabe, S. Ohsaki, A. Fukuta, T. Hanafusa, K. Takada, H. Tanaka, T. Maki, K. Mae, M. T. Miyahara
+    source: Advanced Powder Technology, 28, 3104-3110 (2017).
+  - title: 流動層を用いた農薬懸濁液の直接顆粒化により得られる顆粒水和剤の物性に及ぼす有効成分粒子径の影響
+    authors: 柳澤 和幸, 室井 崇徳, 大坪 敏朗, 綿野 哲
+    source: 日本農薬学会誌, 42, 281-290 (2017).
+  - title: コイン型リチウム一次電池用正極合材用造粒工法の検討
+    authors: 橋本達也, 綿野 哲
+    source: 粉体工学会誌, 54, 473-477 (2017).
+  - title: 流動層を用いた農薬懸濁液の直接顆粒化法における顆粒生成機構および顆粒物性の検討
+    authors: 柳澤和幸, 綿野 哲
+    source: 粉体工学会誌, 53, 710-716（2016）
+- year: 2016
+  items:
+  - title: MD simulation study of direct permeation of a nanoparticle across the cell membrane under an external electric field
+    authors: K. Shimizu, H. Nakamura, S. Watano
+    source: Nanoscale, 8, 11897-11906 (2016).
+  - title: Effect of particle wettability on particle-particle adhesion of colliding particles through droplet
+    authors: H. Kan, H. Nakamura, S. Watano
+    source: Powder Technology, 302, 406-413 (2016).
+  - title: Development of a novel milling system using supercritical carbon dioxide for improvement of dissolution characteristics of water-poorly soluble drugs
+    authors: J.C.W. Fern, H. Nakamura, S. Watano
+    source: Chemical & Pharmaceutical Bulletin, 64, 1720-1725 (2016).
+  - title: Low-temperature growth of nitrogen-doped carbon nanofibers by acetonitrile catalytic CVD using Ni-based catalysts
+    authors: T. Iwasaki, Y. Makino, M. Fukukawa, H. Nakamura, S. Watano
+    source: Applied Nanoscience, 6, 1211-1218 (2016).
+  - title: Mechanochemically assisted synthesis and visible light photocatalytic properties of lanthanum nickel oxide nanoparticles
+    authors: T. Iwasaki, Y. Shimamura, Y. Makino, S. Watano
+    source: Optik, 127, 9081-9087 (2016).
+  - title: 流動層を用いた農薬懸濁液の直接顆粒化法における顆粒生成機構および顆粒物性の検討
+    authors: 柳澤和幸, 綿野 哲
+    source: 粉体工学会誌, 53, 710-716（2016）
+  - title: コイン型リチウム一次電池用正極導電材の最適化とその評価
+    authors: 橋本 達也, 綿野 哲
+    source: 粉体工学会誌, 53, 314-318 (2016)
+  - title: 新規な連続混合混練造粒乾燥システムによる打錠末の製造と成形
+    authors: 逵 隆伸, 田中基大, 浅井直親, 綿野 哲
+    source: 粉体工学会誌, 53, 591-597（2016）
+  - title: 亜鉛フェライトナノ粒子のメカノケミカル合成反応の速度論的解析
+    authors: 廣沢文絵，岩崎智宏，林 和輝，綿野 哲
+    source: 粉体工学会誌, 53, 768-773 (2016).
+- year: 2015
+  items:
+  - title: Response surface methodology study on magnetite nanoparticle formation under hydrothermal conditions
+    authors: N. Mizutani, T. Iwasaki, and S. Watano
+    source: Nanomaterials and Nanotechnology, 5, Article No.13, 7 pages (2015)
+  - title: 「精密微細混合技術 ―製品の高性能・高機能化のキーテクノロジー―」
+    authors: 岩崎 智宏
+    source: 日刊工業新聞 2015年9月18日（金）(12面)
+  - title: 「粒子の空気輸送プロセスのおける帯電現象のコンピュータシミュレーション」
+    authors: 綿野 哲
+    source: 日刊工業新聞 2015年8月27日（木）(14面)
+  - title: DEMによる水平型高速攪拌混合機に内蔵される超高速チョッパーの解析
+    authors: 浅井 直親，綿野 哲
+    source: 粉体工学会誌, 52, 337-344 (2015)
+  - title: 改良型超臨界凍結造粒法の開発と粉末吸入製剤への応用
+    authors: 坂本 陽平，仲村 英也，綿野 哲
+    source: 粉体工学会誌, 52, 330-336 (2015)
+  - title: コイン型リチウム一次電池用正極導電材の最適化とその評価
+    authors: 橋本 達也，綿野 哲
+    source: 粉体工学会誌, 52, 314-318 (2015)
+  - title: マグネタイトナノ粒子の水熱合成における応答曲面法を用いた粒子径制御
+    authors: 水谷直也，岩崎智宏，綿野 哲
+    source: 粉体工学会誌, 52, 180-187 (2015)
+  - title: Numerical simulation of particle-particle adhesion by dynamic liquid bridge
+    authors: H. Kan, H. Nakamura, and S. Watano
+    source: Chemical Engineering Science, 138, 607-615 (2015)
+  - title: Development of tapered rotating fluidized bed granulator for increasing yield of granules
+    authors: H. Nakamura, N. Deguchi, and S. Watano
+    source: Advanced Powder Technology, 26, 494-499 (2015)
+  - title: DEM Analysis of Super High Speed Chopper in a Horizontal High Shear Mixer
+    authors: Naochika Asai, Satoru Watano
+    source: J. Soc. Powder Technol., Japan, 52, 337-344 (2015)
+  - title: Development of Advanced Freeze Granulation by Supercritical Fluid and its Application to Dry Powder Inhalation
+    authors: Yohei Sakamoto, Hideya Nakamura, Satoru Watano
+    source: J. Soc. Powder Technol., 52, 330-336 (2015)
+  - title: Determination of Optimum Conductive Carbon for Coin Type Li Primary Batteries and its Evaluation
+    authors: Tatsuya Hashimoto, Satoru Watano
+    source: J. Soc. Powder Technol., 52, 314-318 (2015)
+  - title: in Hydrothermal Synthesis Using Response Surface Methodology
+    authors: Naoya Mizutani, Tomohiro Iwasaki, Satoru Watano
+    source: J. Soc. Powder Technol., 52, 180-187 (2015)
+- year: 2014
+  items:
+  - title: Numerical Analysis of Fluid Flow and Particle Entrainment in a Novel Tapered Rotating Fluidized Bed
+    authors: H. Nakamura, N. Deguchi, H. Takeuchi, and S. Watano
+    source: Chemical Engineering Science, 116, 725-733 (2014)
+  - title: Synthesis of nitrogen-doped carbon nanocoils with adjustable morphology using Ni-Fe layered double hydroxides as catalyst precursors
+    authors: T. Iwasaki, M. Tomisawa, T. Yoshimura, H. Nakamura, M. Ohyama, K. Asao, and S. Watano
+    source: Nanomaterials and Nanotechnology, 5, 3 (2015).
+  - title: Improvement of dissolution rate of poorly water-soluble drug by wet grinding with bio-compatible phospholipid polymer
+    authors: S. Watano, M. Matsuo, H. Nakamura, and T. Miyazaki
+    source: Chemical Engineering Science, 125, 25-31 (2015)
+  - title: Effect of stator geometry of impact pulverizer on its grinding performance
+    authors: H. Nakamura, H. Kan, H. Takeuchi, and S. Watano
+    source: Chemical Engineering Science, 122, 565-572 (2015)
+  - title: シメチジン結晶多形の物理化学的特性および安定性評価
+    authors: 加藤史恵、松田芳久、綿野 哲
+    source: 粉体工学会誌，51，250-257 (2014)
+  - title: メフェナム酸結晶多形の粉砕特性
+    authors: 加藤史恵, 松田芳久, 綿野 哲
+    source: 粉体工学会誌，51，678-685 (2014)
+  - title: メカノケミカル効果を利用した超常磁性Fe3O4ナノ粒子の合成と応用
+    authors: 岩崎智宏
+    source: セラミックス, 49, 478-482 (2014).
+  - title: 衝撃式粉砕機のシミュレーション
+    authors: 仲村 英也, 竹内 寛久, 綿野 哲
+    source: 粉体技術, 6, 612-617 (2014)
+  - title: 粉体・ナノ粒子の創製と製造・処理技術
+    authors: 綿野 哲（分担執筆）
+    source: 粉体プロセスの計測と制御pp.613-622 テクノシステム ISBN978-4-924728-72-1 C3050
+  - title: 高度な学内の「工場」
+    authors: 綿野 哲
+    source: 日刊工業新聞,2014年６月８日
+  - title: 製品開発に新展開をもたらす精密微細混合技術
+    authors: 岩崎智宏
+    source: 日刊工業新聞，2014年9月29日
+- year: 2013
+  items:
+  - title: Mechanochemical Formation of Superparamagnetic Magnetite Nanoparticles from Ferrihydrite over a Wide Range of pH Environments
+    authors: T. Iwasaki, N. Sato, H. Nakamura, and S. Watano
+    source: Materials Chemistry and Physics, 140, 596-601 (2013).
+  - title: Simple and Rapid Synthesis of Magnetite/Hydroxyapatite Composites for Hyperthermia Treatments via a Mechanochemical Route
+    authors: T. Iwasaki, R. Nakatsuka, K. Murase, H. Takata, H. Nakamura, and S. Watano
+    source: International Journal of Molecular Sciences, 14, 9365-9378 (2013).
+  - title: Synthesis of Nitrogen-doped Carbon Nanocoils via One-step Acetonitrile Catalytic CVD Using a Ni-Fe Layered Double Hydroxide as Catalyst Precursor
+    authors: T. Iwasaki, M. Tomisawa, H. Nakamura, and S. Watano
+    source: Chemical Vapor Deposition, 19, 323-326 (2013).
+  - title: 超高速チョッパーを有する水平型撹拌混合機を用いた付着性微粒子の乾式表面改質
+    authors: 浅井直親，仲村英也，綿野 哲
+    source: 粉体工学会誌, 50, 410-415 (2013).
+  - title: Numerical simulation of particle breakage in dry impact pulverizer
+    authors: H. Takeuchi, H. Nakamura, and S. Watano
+    source: AIChE Journal, 59, 3601-3611 (2013).
+  - title: 金ナノ粒子のモデル生体膜への侵入挙動：分子動力学シミュレーションによる解析
+    authors: 仲村英也，江端陽一，綿野 哲
+    source: 粉体工学会誌, 50, 485-494 (2013).
+  - title: 機能性医薬品の設計とその製造プロセスの最適化
+    authors: 綿野 哲
+    source: 化学工学, 78, 199-201 (2014)
+  - title: 粉・粒体の構造制御、表面処理とプロセス設計
+    authors: 綿野 哲（分担執筆）
+    source: 押し出し造粒機の操作条件と得られる顆粒物性, 技術情報協会, 579-583 (2013)
+  - title: 粉体プロセスにおける静電気の計測と制御
+    authors: 綿野 哲
+    source: 日刊工業新聞, 12面, 平成25年8月20日
+  - title: 新素材開発の可能性を広げる精密微細混合技術
+    authors: 岩崎智宏
+    source: 日刊工業新聞, 6面, 平成25年9月12日
+  - title: 粉体の最新技術を発信
+    authors: 綿野 哲
+    source: 日経産業新聞, 6面, 平成25年10月9日
+  - title: 粉体プロセスにおける最新の計測・制御技術
+    authors: 綿野 哲
+    source: 日刊工業新聞, 18面, 平成25年11月21日
