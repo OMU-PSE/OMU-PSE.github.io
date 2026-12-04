@@ -23,6 +23,12 @@
 </head>
 <body>
   <a class="skip" href="#main">{% if en %}Skip to content{% else %}本文へ移動{% endif %}</a>
+  {%- assign notice = site.notice -%}{%- if en -%}{%- assign notice = site.notice_en -%}{%- endif -%}
+  {%- if notice %}
+  <div class="site-notice" role="note">
+    <div class="wrap">{{ notice }}{% if site.official_url %} {% if en %}Official website: <a href="{{ site.official_url_en }}">{{ site.official_url_en }}</a>{% else %}正式なサイトは<a href="{{ site.official_url }}">こちら</a>です。{% endif %}{% endif %}</div>
+  </div>
+  {%- endif %}
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ home | relative_url }}">
