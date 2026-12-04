@@ -2,6 +2,30 @@
 # title: 論文題目 / url: DOIのURL / authors: 著者（責任著者に*） / source: 雑誌名, 巻, ページ (年)
 - year: 2026
   items:
+  - title: Ball-milling synthesis and drug encapsulation properties of mixed-ligand-modified cyclodextrin-based MOF particles
+    url: https://doi.org/10.1016/j.apt.2026.105495
+    authors: A. Ohashi, S. Ohsaki*, Y. Higuchi, S. Tanaka, H. Nakamura, S. Watano
+    source: Adv. Powder Technol., 37, 105495 (2026)
+  - title: Effect of Quicklime Addition on the Strength of Green Pellets from Fine Ore Powders with Different Degrees of Reduction
+    url: https://doi.org/10.2355/isijinternational.isijint-2026-081
+    authors: K. Kumeda, T. Ichida, S. Ohsaki, S. Watano, S. Fujiwara, Y. Iwami, H. Nakamura
+    source: ISIJ Int., 66, 1483–1491 (2026)
+  - title: Dynamic compression speed control for improving strength of high porosity formulated milk powder intermediate tablets under shortened compression stage time
+    url: https://doi.org/10.1016/j.afres.2026.102634
+    authors: K. Hanyu*, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Appl. Food Res., 6, 102634 (2026)
+  - title: Numerical Analysis of Consolidation and Agglomerate Disintegration Behavior of Bimodal-Sized Particles Under Compression and Shear Application
+    url: https://doi.org/10.1080/00219592.2026.2696146
+    authors: H. Yoshitomi, T. Yano, S. Ohsaki*, H. Nakamura, S. Watano*
+    source: J. Chem. Eng. Japan, 59, 2696146 (2026)
+  - title: In-situ evaluation of the effect of fine-particle addition on battery performance
+    url: https://doi.org/10.1016/j.cherd.2026.06.045
+    authors: S. Katayama, N. Akiyama, M. Iwao, S. Ohsaki*, H. Nakamura, S. Watano
+    source: Chem. Eng. Res. Des., 231, 612–619 (2026)
+  - title: Effect of the humidifying process conditions on the strength of formulated milk powder tablets
+    url: https://doi.org/10.1016/j.jfoodeng.2026.113212
+    authors: K. Hanyu*, S. Ohsaki*, H. Nakamura, S. Watano
+    source: J. Food Eng., 421, 113212 (2026)
   - title: Influence of Liquid Bridge Force Model Implementation on DEM Simulations of Wet Powder Behavior
     url: https://doi.org/10.1080/00219592.2026.2668740
     authors: T. Otsu, S. Ohsaki, S. Watano, H. Nakamura*
@@ -181,6 +205,10 @@
   - title: ヨーロッパ滞在記
     authors: 今吉 優輔
     source: 粉体工学会誌, 60, 35-36 (2023)
+  - title: Enhancement of cell membrane permeability by using charged nanoparticles and a weak external electric field
+    url: https://doi.org/10.1039/d3cp03281g
+    authors: H. Nakamura*, T. Okamura, M. Tajima, R. Kawano, M. Yamaji, S. Ohsaki, S. Watano
+    source: Phys. Chem. Chem. Phys., 25, 32356–32363 (2023)
 - year: 2022
   items:
   - title: Continuous measurement of die wall pressure in a rotary tablet machine

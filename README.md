@@ -65,10 +65,8 @@ http://localhost:4000/ で確認できます。
 
 ## 移行時に補えなかったもの
 
-Web Archive に残っておらず取得できなかった画像があります。該当箇所には `TODO` コメントが入っています（`TODO` で検索してください）。
+Web Archive に残っていなかった画像は，旧サイト用の画像（府大時代のもの）で補いました。アクセスマップ（`map_jp.jpg`）は「大阪府立大学」表記のままです。
 
-- 大崎の顔写真（`members/ohsaki.html`，`en/members/ohsaki.html`）
-- 研究内容「スケールアップ」の図（`img_02.jpg`）
-- アクセスページの地図・路線図（`map.png`，`map_jp.png`，`train_01〜03.gif`，英語版の `access_map.jpg`，`map_en.png`，`en_map.png`）
+研究内容「スケールアップ」の図（`img_02.jpg`）だけは見つからず，`research.html` に `TODO` コメントが入っています。
 
 また，Lab News は Web Archive に残っていた19件のみ移しています（うち本文が残っていたのは6件で，残りはタイトルのみです）。
